@@ -1,24 +1,4 @@
 {
-    "header": {
-        "links": [
-            {
-                "label": "Home",
-                "url": "/"
-            },
-            {
-                "label": "About",
-                "url": "/about"
-            },
-            {
-                "label": "Services",
-                "url": "/service"
-            },
-            {
-                "label": "Blog",
-                "url": "/blog"
-            }
-        ],
-        "ctaText": "Schedule a Call",
-        "ctaLink": "#"
-    }
+    "ctaText": "Schedule a Call",
+    "ctaLink": "/contact"
 }

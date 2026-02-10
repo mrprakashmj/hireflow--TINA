@@ -59,3 +59,30 @@ body {
 .industry-sticky-card:hover .industry-image-area {
   transform: translateY(-5px);
 }
+
+/* Force prose content to be black and visible */
+.prose {
+  color: #000000 !important;
+}
+
+.prose p,
+.prose li,
+.prose div,
+.prose span,
+.prose strong,
+.prose em {
+  color: #000000 !important;
+}
+
+.prose h1,
+.prose h2,
+.prose h3,
+.prose h4,
+.prose h5,
+.prose h6 {
+  color: #021A1F !important;
+}
+
+.prose a {
+  color: #218196 !important;
+}

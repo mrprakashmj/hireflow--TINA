@@ -49,9 +49,43 @@ export function BlogPostClientPage(props: {
             {/* Rich-text body via TinaMarkdown (with visual editing support) */}
             {post.body ? (
                 <section className="py-12 sm:py-16 lg:py-20 bg-white">
-                    <div className="container mx-auto px-4 sm:px-6 max-w-5xl">
-                        <div className="prose prose-lg max-w-none prose-headings:text-[#021A1F] prose-p:text-[#5B6A6D] prose-a:text-[#218196] prose-strong:text-[#021A1F] prose-li:text-[#5B6A6D]">
-                            <TinaMarkdown content={post.body} />
+                    <div className="container mx-auto px-4 sm:px-6 max-w-3xl">
+                        <div className="text-black overflow-hidden font-sans">
+                            <TinaMarkdown
+                                content={post.body}
+                                components={{
+                                    h1: (props: any) => (
+                                        <h1 className="text-6xl font-bold mb-10 mt-14 text-black leading-tight" {...props} />
+                                    ),
+                                    h2: (props: any) => (
+                                        <h2 className="text-5xl font-bold mb-8 mt-12 text-black leading-tight" {...props} />
+                                    ),
+                                    h3: (props: any) => (
+                                        <h3 className="text-4xl font-bold mb-6 mt-10 text-black leading-tight" {...props} />
+                                    ),
+                                    p: (props: any) => (
+                                        <p className="text-xl leading-relaxed mb-8 text-black" {...props} />
+                                    ),
+                                    ul: (props: any) => (
+                                        <ul className="list-disc ml-8 mb-8 space-y-4 text-black" {...props} />
+                                    ),
+                                    ol: (props: any) => (
+                                        <ol className="list-decimal ml-8 mb-8 space-y-4 text-black" {...props} />
+                                    ),
+                                    li: (props: any) => (
+                                        <li className="text-xl text-black pl-2" {...props} />
+                                    ),
+                                    bold: (props: any) => (
+                                        <strong className="font-extrabold text-black" {...props} />
+                                    ),
+                                    italic: (props: any) => (
+                                        <em className="italic text-black" {...props} />
+                                    ),
+                                    a: (props: any) => (
+                                        <a className="text-[#218196] font-semibold underline hover:text-[#0A4D56] transition-colors" {...props} />
+                                    ),
+                                }}
+                            />
                         </div>
                     </div>
                 </section>

@@ -1,80 +1,21 @@
 {
-    "footer": {
-        "ctaTitle": "Ready to transform your HR processes?",
-        "ctaPrimaryButtonText": "Get Free Consultation",
-        "ctaPrimaryButtonLink": "#",
-        "ctaSecondaryButtonText": "Free Demo",
-        "ctaSecondaryButtonLink": "#",
-        "brandDescription": "Your ultimate solution to streamline HR operations",
-        "exploreLinks": [
-            {
-                "label": "Home",
-                "url": "/"
-            },
-            {
-                "label": "Services",
-                "url": "/service"
-            },
-            {
-                "label": "Case study",
-                "url": "/case-study"
-            },
-            {
-                "label": "Solutions",
-                "url": "/solution"
-            },
-            {
-                "label": "Contact",
-                "url": "/contact"
-            }
-        ],
-        "learnLinks": [
-            {
-                "label": "About",
-                "url": "/about"
-            },
-            {
-                "label": "FAQs",
-                "url": "/faq"
-            },
-            {
-                "label": "Blogs",
-                "url": "/blog"
-            },
-            {
-                "label": "Privacy policy",
-                "url": "/privacy"
-            },
-            {
-                "label": "Terms & Conditions",
-                "url": "/terms"
-            }
-        ],
-        "utilityLinks": [
-            {
-                "label": "Style guide",
-                "url": "#"
-            },
-            {
-                "label": "Changelog",
-                "url": "#"
-            },
-            {
-                "label": "Licenses",
-                "url": "#"
-            },
-            {
-                "label": "Protected",
-                "url": "#"
-            },
-            {
-                "label": "Not found",
-                "url": "/404"
-            }
-        ],
-        "phone": "+44 45 7200 8200",
-        "email": "info@hiresync.com",
-        "address": "12 Elm street, Australia WCIX OAA",
-        "copyrightText": "Copyright © Mintedge | Designed by Victorflow | Powered by Webflow"
-    }
+    "ctaTitle": "Ready to transform your HR processes?",
+    "ctaPrimaryButtonText": "Get Free Consultation",
+    "ctaPrimaryButtonLink": "/contact",
+    "ctaSecondaryButtonText": "Free Demo",
+    "ctaSecondaryButtonLink": "/contact",
+    "companyName": "HireFlow",
+    "companyDescription": "Streamline HR, boost productivity, and simplify workforce management.",
+    "contactEmail": "info@hireflow.com",
+    "contactPhone": "+1 (555) 123-4567",
+    "socialLinks": [
+        {
+            "platform": "LinkedIn",
+            "url": "https://linkedin.com"
+        },
+        {
+            "platform": "Twitter",
+            "url": "https://twitter.com"
+        }
+    ]
 }

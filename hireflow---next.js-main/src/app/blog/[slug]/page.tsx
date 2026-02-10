@@ -3,7 +3,6 @@ import { Metadata } from 'next';
 
 import { BlogPostClientPage } from '@/components/BlogPostClientPage';
 import { RelatedPosts } from '@/components/RelatedPosts';
-import { BlogCTA } from '@/components/BlogCTA';
 import { getRelatedPosts, getAllBlogPosts } from '@/data/blog-data';
 import client from '../../../../tina/__generated__/client';
 
@@ -47,7 +46,6 @@ export default async function BlogDetailPage({ params }: { params: Promise<{ slu
                     data={result.data}
                 />
                 <RelatedPosts posts={relatedPosts} />
-                <BlogCTA />
             </main>
         );
     } catch {

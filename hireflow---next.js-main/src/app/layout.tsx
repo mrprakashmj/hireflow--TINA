@@ -23,6 +23,7 @@ export const metadata: Metadata = {
 
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
+import { GlobalClient } from "@/components/GlobalClient";
 import { AOSProvider } from "@/components/AOSProvider";
 
 // ... imports
@@ -42,15 +43,22 @@ export default async function RootLayout({
         className={`${jakarta.variable} ${geistSans.variable} antialiased font-sans`}
       >
         <AOSProvider>
-          <Navbar
-            data={headerData.data}
-          />
-          <main className="pt-[103px]">
-            {children}
-          </main>
-          <Footer
-            data={footerData.data}
-          />
+          <GlobalClient
+            header={{
+              query: headerData.query,
+              variables: headerData.variables,
+              data: headerData.data as any,
+            }}
+            footer={{
+              query: footerData.query,
+              variables: footerData.variables,
+              data: footerData.data as any,
+            }}
+          >
+            <main className="pt-[103px]">
+              {children}
+            </main>
+          </GlobalClient>
         </AOSProvider>
       </body>
     </html>

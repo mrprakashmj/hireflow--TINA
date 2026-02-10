@@ -1,0 +1,125 @@
+/* TinaCMS Custom Styles - Force Black Text in Rich Text Editor */
+
+/* OVERRIDE CSS VARIABLES */
+:root {
+    --tina-color-primary-text: #000000 !important;
+    --text-color: #000000 !important;
+    --foreground: #000000 !important;
+}
+
+body,
+body *,
+.tina-tailwind,
+.tina-tailwind * {
+    --tw-text-opacity: 1 !important;
+    color: rgb(0 0 0 / var(--tw-text-opacity)) !important;
+}
+
+/* ULTRA HIGH PRIORITY: Override everything with maximum specificity */
+body .ProseMirror,
+body .ProseMirror *,
+html body .ProseMirror p,
+html body .ProseMirror span,
+html body .ProseMirror div,
+html body div[contenteditable="true"],
+html body div[contenteditable="true"] *,
+.tina-tailwind .ProseMirror,
+.tina-tailwind .ProseMirror * {
+    color: #000000 !important;
+    caret-color: #000000 !important;
+}
+
+/* CRITICAL: Force all text in ProseMirror editor to be BLACK */
+.ProseMirror,
+.ProseMirror *,
+.ProseMirror p,
+.ProseMirror h1,
+.ProseMirror h2,
+.ProseMirror h3,
+.ProseMirror h4,
+.ProseMirror h5,
+.ProseMirror h6,
+.ProseMirror li,
+.ProseMirror span,
+.ProseMirror div,
+.ProseMirror strong,
+.ProseMirror em,
+.ProseMirror b,
+.ProseMirror i {
+    color: #000000 !important;
+}
+
+/* Target with class selectors too */
+.tina-tailwind .ProseMirror,
+.tina-tailwind .ProseMirror *,
+.tina-tailwind .ProseMirror p,
+.tina-tailwind .ProseMirror h1,
+.tina-tailwind .ProseMirror h2,
+.tina-tailwind .ProseMirror h3,
+.tina-tailwind .ProseMirror h4,
+.tina-tailwind .ProseMirror h5,
+.tina-tailwind .ProseMirror h6,
+.tina-tailwind .ProseMirror li,
+.tina-tailwind .ProseMirror span,
+.tina-tailwind .ProseMirror div,
+.tina-tailwind .ProseMirror strong,
+.tina-tailwind .ProseMirror em {
+    color: #000000 !important;
+}
+
+/* Override any conflicting text color classes */
+[class*="text-"],
+.text-white,
+.text-gray {
+    color: #000000 !important;
+}
+
+/* Ensure editor content is visible */
+div[contenteditable="true"],
+div[contenteditable="true"] *,
+div[contenteditable="true"] p,
+div[contenteditable="true"] span {
+    color: #000000 !important;
+}
+
+/* Style placeholder text (keep this gray so it's distinguishable) */
+.ProseMirror p.is-editor-empty:first-child::before {
+    color: #9ca3af !important;
+}
+
+/* Code blocks and inline code */
+.ProseMirror code {
+    color: #1f2937 !important;
+    background-color: #f3f4f6 !important;
+    padding: 2px 4px !important;
+    border-radius: 3px !important;
+}
+
+.ProseMirror pre code {
+    color: #f8f9fa !important;
+    background-color: #1f2937 !important;
+}
+
+/* Links - make them blue so they're distinguishable */
+.ProseMirror a {
+    color: #2563eb !important;
+    text-decoration: underline !important;
+}
+
+/* Blockquotes */
+.ProseMirror blockquote {
+    color: #374151 !important;
+    border-left: 4px solid #d1d5db !important;
+    padding-left: 1rem !important;
+}
+
+/* Lists */
+.ProseMirror ul,
+.ProseMirror ol {
+    color: #000000 !important;
+}
+
+.ProseMirror ul li,
+.ProseMirror ol li {
+    color: #000000 !important;
+}
