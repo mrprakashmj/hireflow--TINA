@@ -1,0 +1,59 @@
+{
+    "title": "Services",
+    "blocks": [
+        {
+            "_template": "serviceHero",
+            "badge": "Expert Service",
+            "title": "Improve Efficiency Through HRM System",
+            "image": "/images/Team meeting.png"
+        },
+        {
+            "_template": "serviceList",
+            "subtitle": "Expert Services",
+            "title": "Tailored Services For\nWorkforce Management",
+            "card1Title": "Recruitment & Onboarding",
+            "card1Description": "Streamline hiring processes and deliver seamless onboarding experiences effortlessly every time.",
+            "card2Title": "Payroll Management",
+            "card2Description": "Automate salary processing, tax deductions, and compliance with ease.",
+            "card3Title": "Attendance & Leave Management",
+            "card3Description": "Monitor work hours, leaves, and attendance in real-time with precision.",
+            "card4Title": "Performance & Appraisals",
+            "card4Description": "Automate appraisals, track KPIs, and provide feedback to boost.",
+            "card5Title": "Self-Service Portal",
+            "card5Description": "Empower staff with secure way to private data & leave requests.",
+            "card6Title": "Performance Management",
+            "card6Description": "Set goals, track progress, and boost employee growth effectively across all company teams."
+        },
+        {
+            "_template": "serviceTestimonials",
+            "subtitle": "Testimonials",
+            "title": "Voices of Our\nHappy Clients",
+            "items": [
+                {
+                    "name": "Sarah Williams",
+                    "role": "CEO @Logoipsm",
+                    "image": "/images/Sarah Williams.png",
+                    "quote": "What sets HRsync apart is its user-friendly interface and dedication to security. We no longer have to worry about compliance risks or handling complex HR processes manually."
+                },
+                {
+                    "name": "John Smith",
+                    "role": "HR Manager @XYZ",
+                    "image": "/images/John Smith.png",
+                    "quote": "What sets HRsync apart is its user-friendly interface and dedication to security. We no longer have to worry about compliance risks or handling complex HR processes manually."
+                },
+                {
+                    "name": "Sophia Lee",
+                    "role": "People Operations Manager",
+                    "image": "/images/Sophia Lee.png",
+                    "quote": "Our workflow has drastically improved. The HRM solution is user-friendly, allowing us to better engage with employees and optimize HR processes effortlessly."
+                },
+                {
+                    "name": "Michael Johnson",
+                    "role": "Talent Acquisition Lead",
+                    "image": "/images/Michael Johnson.png",
+                    "quote": "An excellent HRM platform! It simplified onboarding, payroll, and performance tracking, giving our team more time to focus on strategic growth initiatives."
+                }
+            ]
+        }
+    ]
+}

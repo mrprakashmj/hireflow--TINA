@@ -1,0 +1,23 @@
+{
+    "title": "Contact",
+    "blocks": [
+        {
+            "_template": "contactHero",
+            "subtitle": "REACH OUT",
+            "title": "Get in Touch with Us"
+        },
+        {
+            "_template": "contactForm",
+            "image": "/images/Woman Using Smartphone.png"
+        },
+        {
+            "_template": "contactInfo",
+            "email": "info@hrsync.com",
+            "emailDesc": "Contact us by email for questions, support, or business inquiries today.",
+            "phone": "+44 45 7250 8200",
+            "phoneDesc": "Call us directly for assistance, inquiries, or quick support anytime today.",
+            "address": "12 Elm street, Australia",
+            "addressDesc": "Visit our office for consultations, support, or to discuss your business."
+        }
+    ]
+}

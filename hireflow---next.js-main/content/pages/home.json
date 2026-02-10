@@ -1,0 +1,175 @@
+{
+    "title": "Home",
+    "blocks": [
+        {
+            "_template": "hero",
+            "heading": "Effortless HR ",
+            "headingHighlight": "Solutions",
+            "headingSuffix": " For Business.",
+            "description": "Streamline HR, boost productivity, and simplify workforce management for efficiency and employee satisfaction.",
+            "ctaText": "Start Your Journey",
+            "ctaLink": "/about",
+            "secondaryCtaText": "Explore Solutions",
+            "secondaryCtaLink": "/solution",
+            "heroImage": "/images/home-banner-img.jpg",
+            "smallImage": "/images/home-banner-samll-img.jpg",
+            "statNumber": "500+",
+            "statText": "Worldwide Structured Hiring"
+        },
+        {
+            "_template": "logoStrip",
+            "title": "Backed by Global Leaders",
+            "logos": [
+                {
+                    "src": "/images/client-logo-01.svg",
+                    "alt": "Client marquee badge"
+                },
+                {
+                    "src": "/images/client-logo-02.svg",
+                    "alt": "Client marquee badge"
+                },
+                {
+                    "src": "/images/client-logo-03.svg",
+                    "alt": "Client marquee badge"
+                },
+                {
+                    "src": "/images/client-logo-04.svg",
+                    "alt": "Client marquee badge"
+                }
+            ]
+        },
+        {
+            "_template": "howWeHelp",
+            "subtitle": "What we do",
+            "sectionTitle": "Driving Business Growth Without Limits",
+            "cards": [
+                {
+                    "icon": "/images/help-icon-01.svg",
+                    "title": "Streamlined Hiring",
+                    "description": "Find, hire, and onboard top talent quickly with seamless automation, performance and efficiency.",
+                    "bgColor": "#E1F7FC"
+                },
+                {
+                    "icon": "/images/help-icon-02.svg",
+                    "title": "Effortless Payroll",
+                    "description": "Automate payroll processing, ensure accuracy, and simplify compliance seamlessly with ease.",
+                    "bgColor": "#FFF2EB"
+                },
+                {
+                    "icon": "/images/help-icon-03.svg",
+                    "title": "Smart Insights",
+                    "description": "Gain real-time workforce analytics to make better, data-driven business decisions fast.",
+                    "bgColor": "#F1F6F6"
+                }
+            ]
+        },
+        {
+            "_template": "systemOverview",
+            "subtitle": "System Overview",
+            "title": "Understand Our System Fast",
+            "heroImage": "/images/overview-img-01.jpg",
+            "graphImage": "/images/overview-graph-img-01.png",
+            "items": [
+                {
+                    "title": "Onboard Easily",
+                    "description": "Sign up, set preferences, and configure HR settings effortlessly with speed and accuracy."
+                },
+                {
+                    "title": "Manage Efficiently",
+                    "description": "Streamline daily operations, handle requests, and oversee team performance in one place."
+                },
+                {
+                    "title": "Grow Smartly",
+                    "description": "Leverage data insights to scale your workforce and optimize business strategies."
+                }
+            ]
+        },
+        {
+            "_template": "industryServed",
+            "title": "Who Thrives With Our HRM Platform?",
+            "subtitle": "Sectors Covered",
+            "items": [
+                {
+                    "image": "/images/industry-img-02.jpg",
+                    "icon": "/images/industry-icon-02.svg",
+                    "title": "Tech Companies",
+                    "description": "Simplify scheduling, compliance, and HR processes for seamless HR workforce management."
+                },
+                {
+                    "image": "/images/industry-img-03.jpg",
+                    "icon": "/images/industry-icon-01.svg",
+                    "title": "SMBs",
+                    "description": "Automate payroll, hiring, and workforce management to boost compliance efficiency and growth."
+                },
+                {
+                    "image": "/images/industry-img-01.jpg",
+                    "icon": "/images/industry-icon-03.svg",
+                    "title": "Healthcare",
+                    "description": "Enhance productivity with HR workflows, collaboration, and performance tracking."
+                }
+            ]
+        },
+        {
+            "_template": "coreFeatures",
+            "headerSubtitle": "EXPERT SERVICES",
+            "headerTitle": "Tailored Services For Workforce Management",
+            "card1Title": "Recruitment & Onboarding",
+            "card1Desc": "Simplify hiring and onboarding with automated workflows, talent tracking, and seamless integration tools.",
+            "card2Title": "Employee Management",
+            "card2Desc": "Streamline employee data, roles, and compliance in one powerful and intuitive platform always.",
+            "card2Image": "/images/core-feature-img-01.jpg",
+            "card3Title": "Payroll & Benefits",
+            "card3Desc": "Automate payroll processing, deductions, and benefits administration for accuracy and full compliance with ease.",
+            "card4Title": "Attendance & Leave Management",
+            "card4Desc": "Monitor work hours, leaves, and attendance in real-time with precision. Ensure accuracy within automated tracking and insightful reporting tools."
+        },
+        {
+            "_template": "testimonials",
+            "title": "What Our Clients Say",
+            "items": [
+                {
+                    "name": "Sarah Johnson",
+                    "role": "HR Director",
+                    "company": "Tech Corp",
+                    "content": "This platform has transformed how we manage our workforce. Highly recommended!",
+                    "rating": 5
+                },
+                {
+                    "name": "Michael Chen",
+                    "role": "CEO",
+                    "company": "Startup Inc",
+                    "content": "The automation features saved us countless hours. Game changer for small businesses.",
+                    "rating": 5
+                }
+            ]
+        },
+        {
+            "_template": "insights",
+            "subtitle": "INSIGHTS",
+            "title": "Trend & Insight Shapings HR Management",
+            "articles": [
+                {
+                    "image": "/images/efficiency.png",
+                    "label": "Efficiency",
+                    "date": "25 Jul 2025",
+                    "title": "Streamline HR With Automated Workforce Management",
+                    "link": "/insights/efficiency"
+                },
+                {
+                    "image": "/images/engagement.png",
+                    "label": "Engagement",
+                    "date": "22 Jun 2025",
+                    "title": "Improve Employee Engagement Using HRM Solutions",
+                    "link": "/insights/engagement"
+                },
+                {
+                    "image": "/images/productivity.png",
+                    "label": "Productivity",
+                    "date": "31 May 2025",
+                    "title": "Boost Productivity With Efficient HR Systems",
+                    "link": "/insights/productivity"
+                }
+            ]
+        }
+    ]
+}

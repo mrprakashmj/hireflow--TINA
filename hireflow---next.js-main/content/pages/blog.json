@@ -1,0 +1,14 @@
+{
+    "title": "Blog",
+    "blocks": [
+        {
+            "_template": "blogHero",
+            "badge": "INSIGHTS",
+            "title": "Trend & Insight Shapings HR Management",
+            "featuredBadge": "Our Blogs",
+            "featuredTitle": "HRM Improves Workflow and Compliance Standards",
+            "featuredDescription": "Managing payroll can be complex, time-consuming, and prone to errors if not handled with precision. Our Payroll Management Services are designed",
+            "featuredImage": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=1200&h=800&fit=crop"
+        }
+    ]
+}

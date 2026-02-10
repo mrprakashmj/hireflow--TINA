@@ -1,0 +1,90 @@
+{
+    "title": "Pricing",
+    "blocks": [
+        {
+            "_template": "pricingHero",
+            "subtitle": "Packages",
+            "title": "Pricing Plans Tailored \n For Your Business",
+            "items": [
+                {
+                    "name": "Starter",
+                    "description": "Essential tools to kickstart your business efficiently & affordably.",
+                    "price": "$29",
+                    "period": "/Month",
+                    "buttonText": "Upgrade Your Business",
+                    "buttonLink": "#",
+                    "isPopular": false,
+                    "features": [
+                        "Workflow Automation",
+                        "HR Management",
+                        "Payroll Processing",
+                        "Self-Service"
+                    ],
+                    "unavailableFeatures": [
+                        "Custom Reports",
+                        "24/7 Support"
+                    ]
+                },
+                {
+                    "name": "Professional",
+                    "description": "Advanced features designed to grow your business & streamline operations.",
+                    "price": "$79",
+                    "period": "/Month",
+                    "buttonText": "Upgrade Your Business",
+                    "buttonLink": "#",
+                    "isPopular": true,
+                    "features": [
+                        "Candidate Screening",
+                        "Talent Tracking",
+                        "Payroll Management",
+                        "Custom Reports",
+                        "Tool Integration"
+                    ],
+                    "unavailableFeatures": [
+                        "24/7 Support"
+                    ]
+                },
+                {
+                    "name": "Enterprise",
+                    "description": "Comprehensive solutions for large businesses seeking full-scale growth.",
+                    "price": "$139",
+                    "period": "/Month",
+                    "buttonText": "Upgrade Your Business",
+                    "buttonLink": "#",
+                    "isPopular": false,
+                    "features": [
+                        "Recruitment Automation",
+                        "HR Analytics",
+                        "Payroll & Tax",
+                        "Employee Engagement",
+                        "Custom Workflows",
+                        "Dedicated Support"
+                    ]
+                }
+            ]
+        },
+        {
+            "_template": "pricingFAQ",
+            "subtitle": "FAQ",
+            "title": "Frequently Asked \n Questions",
+            "items": [
+                {
+                    "question": "1. What is the purpose of the HRM system?",
+                    "answer": "Our HRM system determines HR processes, automates tasks, and provides real-time insights to help businesses manage their workforce efficiently."
+                },
+                {
+                    "question": "2. How does the HRM system aid recruitment and onboarding?",
+                    "answer": "It streamlines the entire process from job posting to candidate screening and digital onboarding, creating a seamless experience for new hires."
+                },
+                {
+                    "question": "3. Is employee data secure within the HRM system?",
+                    "answer": "Yes, we use enterprise-grade encryption, regular backups, and strict access controls to ensure your employee data remains secure and confidential."
+                },
+                {
+                    "question": "4. Can the HRM system be tailored to our organization's needs?",
+                    "answer": "Absolutely. Our Professional and Enterprise plans offer extensive customization options for workflows, reports, and integrations to match your specific requirements."
+                }
+            ]
+        }
+    ]
+}

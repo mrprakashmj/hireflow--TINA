@@ -1,0 +1,94 @@
+{
+    "title": "About Us",
+    "blocks": [
+        {
+            "_template": "aboutHero",
+            "badge": "About Us",
+            "title": "Driving Business Growth Through Innovation",
+            "image": "/images/abouthero.png",
+            "experienceNumber": "10+",
+            "experienceText": "Years of\nExperience"
+        },
+        {
+            "_template": "aboutJourney",
+            "badge": "The Journey",
+            "title": "Driven by Passion, Focused on Excellence",
+            "card1Number": "01",
+            "card1Title": "Our Goals",
+            "card1Description": "Driving innovation, empowering people, and achieving sustainable business growth together.",
+            "card2Number": "02",
+            "card2Title": "Our Path",
+            "card2Description": "Guided by vision, fueled by passion, and creating impactful solutions for lasting growth.",
+            "centerImage": "/images/Team Collaboration.png"
+        },
+        {
+            "_template": "aboutValues",
+            "title": "Enhancements to\nImprove HR Efficiency",
+            "subtitle": "Key Ethics",
+            "heroImage": "/images/HR Efficiency.png",
+            "items": [
+                {
+                    "title": "AI Analytics",
+                    "description": "Use AI to analyze employee data for smarter workforce management decisions every day."
+                },
+                {
+                    "title": "Onboarding Automation",
+                    "description": "Streamline new hire processes with automated, personalized onboarding workflows for lasting success."
+                },
+                {
+                    "title": "Feedback Loop",
+                    "description": "Enable real-time performance feedback for continuous improvement and deeper engagement."
+                }
+            ]
+        },
+        {
+            "_template": "aboutTeam",
+            "title": "The Creative Team\nPowering Our Success",
+            "subtitle": "The Crew",
+            "items": [
+                {
+                    "name": "John Davis",
+                    "role": "Chief Executive Officer",
+                    "image": "/images/John Davis.png",
+                    "showInsta": true,
+                    "showLinkedin": true
+                },
+                {
+                    "name": "Sarah Williams",
+                    "role": "Chief Technology Officer",
+                    "image": "/images/Sarah Williams.png",
+                    "showInsta": true,
+                    "showLinkedin": false
+                },
+                {
+                    "name": "Michael Thompson",
+                    "role": "Human Resources Director",
+                    "image": "/images/Michael Thompson.png",
+                    "showInsta": true,
+                    "showLinkedin": true
+                },
+                {
+                    "name": "Aarav Mehta",
+                    "role": "Client Success Manager",
+                    "image": "/images/Aarav Mehta.png",
+                    "showInsta": false,
+                    "showLinkedin": true
+                },
+                {
+                    "name": "Rohan Malhotra",
+                    "role": "Business Growth Strategist",
+                    "image": "/images/Rohan Malhotra.png",
+                    "showInsta": true,
+                    "showLinkedin": true
+                },
+                {
+                    "name": "Liya Thomas",
+                    "role": "Strategic Planning Advisor",
+                    "image": "/images/Liya Thomas.png",
+                    "showInsta": true,
+                    "showLinkedin": false
+                }
+            ]
+        }
+    ]
+}

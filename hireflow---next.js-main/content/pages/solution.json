@@ -1,0 +1,48 @@
+{
+    "title": "Solutions",
+    "blocks": [
+        {
+            "_template": "solutionHero",
+            "subtitle": "Solutions",
+            "title": "Improve Efficiency Through HRM System",
+            "image": "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=1600&q=80"
+        },
+        {
+            "_template": "solutionGrid",
+            "subtitle": "Smart Solutions",
+            "title": "Tailored Solutions For Your Business Needs",
+            "items": [
+                {
+                    "title": "Small & Medium Enterprises",
+                    "desc": "Streamlined HR solutions for growing businesses and teams.",
+                    "image": "/images/Small & Medium Enterprises.png"
+                },
+                {
+                    "title": "Large-Scale Corporations",
+                    "desc": "Scalable workforce management for enterprise-wide HR operations.",
+                    "image": "/images/Large-Scale Corporations.png"
+                },
+                {
+                    "title": "Remote & Hybrid Teams",
+                    "desc": "Cloud-based HR tools for seamless remote team management.",
+                    "image": "/images/Remote & Hybrid Teams.png"
+                },
+                {
+                    "title": "Recruitment & Staffing Firms",
+                    "desc": "AI-powered hiring, onboarding, and candidate tracking system.",
+                    "image": "/images/Recruitment & Staffing Firms.png"
+                },
+                {
+                    "title": "Healthcare & Hospitality",
+                    "desc": "Efficient scheduling, payroll, and compliance for service industries.",
+                    "image": "/images/Healthcare & Hospitality.png"
+                },
+                {
+                    "title": "Manufacturing & Industrial Sector",
+                    "desc": "Workforce automation for labor tracking and shift management.",
+                    "image": "/images/Manufacturing & Industrial Sector.png"
+                }
+            ]
+        }
+    ]
+}
